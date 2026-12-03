@@ -4,4 +4,5 @@ if (UTILS_IS_FOUND STREQUAL "NOTFOUND")
     # generate one
 endif()
 
-download_file_and_uncompress("https://ftpmirror.gnu.org/octave/windows/octave-8.4.0-w64.zip")
+download_file_and_uncompress("https://ftpmirror.gnu.org/octave/windows/octave-11.3.0-w64.zip")
+

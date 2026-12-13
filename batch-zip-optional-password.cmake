@@ -27,7 +27,7 @@ foreach(file ${ALL_OF_MY_FILES})
 			OUTPUT_STRIP_TRAILING_WHITESPACE)
 	else()
 		execute_process(
-			COMMAND "C:/Program Files/7-Zip/7z.exe" "a" "${FILE_NAME_WITHOUT_EXTENSION}.zip" "${file}" "-p${PASSWORD}"
+			COMMAND "C:/Program Files/7-Zip/7z.exe" "a" -mem=AES256 "${FILE_NAME_WITHOUT_EXTENSION}.zip" "${file}" "-p${PASSWORD}"
 			WORKING_DIRECTORY ${DIRECTORY_NORMALIZED}
 			OUTPUT_STRIP_TRAILING_WHITESPACE)
 	endif()
